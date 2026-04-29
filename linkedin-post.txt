@@ -1,0 +1,3 @@
+Delivered a complete SAP SD Document Flow solution with CDS + OData V4 + Fiori Elements + Launchpad deployment.
+
+#SAP #S4HANA #ABAP #Fiori
